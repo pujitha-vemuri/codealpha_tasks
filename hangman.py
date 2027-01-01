@@ -1,3 +1,5 @@
+
+# Hangman Game - A simple word guessing game
 import random
 
 words = ["apple", "python", "computer"]
