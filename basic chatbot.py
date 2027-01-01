@@ -1,3 +1,4 @@
+# Basic Chatbot - Responds to simple user messages
 print("Chatbot: Hello! Welcome.")
 
 while True:
