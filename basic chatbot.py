@@ -1,15 +1,18 @@
 # Basic Chatbot - Responds to simple user messages
-print("Chatbot: Hello! Welcome.")
+def chatbot():
+    print("Chatbot: Hello! Welcome.")
 
-while True:
-    msg = input("You: ").lower()
+    while True:
+        user = input("You: ").lower()
 
-    if msg == "hello":
-        print("Bot: Hi!")
-    elif msg == "how are you":
-        print("Bot: I am fine!")
-    elif msg == "bye":
-        print("Bot: Goodbye!")
-        break
-    else:
-        print("Bot: Sorry, I don't understand.")
+        if user == "hello":
+            print("Chatbot: Hi!")
+        elif user == "how are you":
+            print("Chatbot: I'm fine, thanks!")
+        elif user == "bye":
+            print("Chatbot: Goodbye!")
+            break
+        else:
+            print("Chatbot: Sorry, I don't understand.")
+
+chatbot()
