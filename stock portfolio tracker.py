@@ -1,3 +1,4 @@
+# Stock Portfolio Tracker - Calculates total stock investment
 portfolio = {}
 
 name = input("Stock name: ")
