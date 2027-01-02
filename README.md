@@ -1,9 +1,8 @@
-# codealpha_tasks
-# CodeAlpha Internship Tasks
 
-This repository contains my Python internship projects.
+# CodeAlpha Python Programming Internship Tasks
 
-## Projects
+This repository contains my Python internship tasks.
+## Tasks completed :
 
 1. Hangman Game
 2. Stock Portfolio Tracker
