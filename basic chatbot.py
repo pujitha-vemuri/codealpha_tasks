@@ -3,13 +3,13 @@ def chatbot():
     print("Chatbot: Hello! Welcome.")
 
     while True:
-        user = input("You: ").lower()
+        user = input("You: ").lower().strip()
 
-        if user == "hello":
+        if user in ["hello", "hi", "hey"]:
             print("Chatbot: Hi!")
-        elif user == "how are you":
+        elif user in ["how are you", "how are you?"]:
             print("Chatbot: I'm fine, thanks!")
-        elif user == "bye":
+        elif user in ["bye", "goodbye"]:
             print("Chatbot: Goodbye!")
             break
         else:
